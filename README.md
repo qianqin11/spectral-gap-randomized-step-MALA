@@ -3,6 +3,9 @@
 This repository accompanies the paper *A spectral gap for
 Metropolis-adjusted Langevin algorithm with a uniformly randomized step size*.
 
+The project began with a [ChatGPT conversation](https://chatgpt.com/share/6b2d4c9c-d9d4-83e9-b27e-021aad5455e1)
+about spectral gap bounds for MALA.
+
 - The [simulation package](simulation/README.md) contains the code and data
   for reproducing the numerical results in Section 6.
 - The [Lean package](formalization/README.md) formalizes all results in the
